@@ -1,7 +1,7 @@
 Summary:	Hangul Input Method Engine for SCIM
 Name:		scim-hangul
 Version:	0.4.0
-Release:	2
+Release:	3
 License:	GPLv3+
 Group:		System/Internationalization
 Url:		https://www.scim-im.org/
